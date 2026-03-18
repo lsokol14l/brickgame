@@ -1,0 +1,11 @@
+{
+    "clangd.path": "/usr/bin/clangd",
+    "clangd.arguments": [
+        "--background-index",
+        "--clang-tidy",
+        "--completion-style=detailed",
+        "--header-insertion=never",
+        "--query-driver=/usr/bin/g++"
+    ],
+    "C_Cpp.default.compilerPath": "/usr/bin/g++"
+}

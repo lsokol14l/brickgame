@@ -1,0 +1,13 @@
+CompileFlags:
+  Add: 
+    - "-I/usr/include/qt"
+    - "-I/usr/include/qt/QtCore"
+    - "-I/usr/include/qt/QtGui"
+    - "-I/usr/include/qt/QtWidgets"
+    - "-I/usr/include/x86_64-linux-gnu/qt6"
+    - "-I/usr/include/x86_64-linux-gnu/qt6/QtCore"
+    - "-I/usr/include/x86_64-linux-gnu/qt6/QtGui"
+    - "-I/usr/include/x86_64-linux-gnu/qt6/QtWidgets"
+    - "-DQT_CORE_LIB"
+    - "-DQT_GUI_LIB"
+    - "-DQT_WIDGETS_LIB"
